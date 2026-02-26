@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Santander.HackerNews.Application/Santander.HackerNews.Application.csproj" Id="9b2193c4-f319-4a01-9c90-4e99a70d3493" />
+  <Project Path="Santander.HackerNews.Domain/Santander.HackerNews.Domain.csproj" Id="b503e823-682b-48dd-a193-a8ebfc796fca" />
+  <Project Path="Santander.HackerNews.Infrastructure/Santander.HackerNews.Infrastructure.csproj" Id="6ef87532-d7eb-4a1d-966f-03b89682ec38" />
+  <Project Path="Santander.HackerNewsApi/Santander.HackerNews.Api.csproj" />
+</Solution>

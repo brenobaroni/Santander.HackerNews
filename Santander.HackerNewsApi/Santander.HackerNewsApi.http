@@ -1,0 +1,6 @@
+@Santander.HackerNewsApi_HostAddress = http://localhost:5227
+
+GET {{Santander.HackerNewsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

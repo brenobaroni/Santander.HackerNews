@@ -1,0 +1,6 @@
+services:
+  santander.hackernews.api:
+    image: ${DOCKER_REGISTRY-}santanderhackernewsapi
+    build:
+      context: .
+      dockerfile: Santander.HackerNewsApi/Dockerfile
