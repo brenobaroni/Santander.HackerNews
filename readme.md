@@ -49,5 +49,5 @@ docker compose up -d
 **URLs for testing**
 
 - `http://localhost:5000/api/stories/21233041?quantity=10`
-- `http://localhost:5000/api/stories/21233041?quantity=100`
-- `http://localhost:5000/api/stories/21233041?quantity=10`
+- `http://localhost:5000/api/stories/21233041?quantity=100` - \*max 100 items.
+- `http://localhost:5000/api/stories/21233041` - returns default 10 items.
